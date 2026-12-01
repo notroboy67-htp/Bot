@@ -1,0 +1,16 @@
+# Secrets
+.env
+config.local.py
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Runtime VPS data and downloaded root filesystems
+bin/
+downloads/
+vps/
+vps-data.json
+vps-data.tmp

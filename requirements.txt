@@ -1,0 +1,1 @@
+discord.py>=2.3.0\npsutil>=5.9.0\npython-dotenv>=1.0.0\n
