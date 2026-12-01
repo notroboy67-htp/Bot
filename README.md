@@ -17,8 +17,7 @@ A Discord slash-command bot for deploying and managing per-user Linux root files
 Requirements: Linux x86_64, Python 3.11.4+, network access, and enough storage.
 
 ```bash
-unzip NRB-VPS-Bot.zip
-cd NRB-VPS-Bot
+cd Bot
 cp .env.example .env
 nano .env
 chmod +x start.sh
