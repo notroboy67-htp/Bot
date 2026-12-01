@@ -20,6 +20,13 @@ Requirements: Linux x86_64, Python 3.11.4+, network access, and enough storage.
 cd Bot
 cp .env.example .env
 nano .env
+cat > requirements.txt <<'EOF'
+discord.py>=2.3.0
+psutil>=5.9.0
+python-dotenv>=1.0.0
+EOF
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
 chmod +x start.sh
 ./start.sh
 ```
